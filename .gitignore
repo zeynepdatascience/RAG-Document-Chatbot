@@ -1,0 +1,6 @@
+.env
+my_env/
+db/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
